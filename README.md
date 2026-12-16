@@ -10,7 +10,6 @@ Theoretical particle physicist at the **University of Oklahoma** (Homer L. Dodge
 |---|---|
 | [N-Body-Simulation](https://github.com/sidsam2026/N-Body-Simulation) | Orbital dynamics: Euler vs. leapfrog integrators, Voyager gravity assists past Jupiter and Saturn, with animations |
 | [Fast-Fourier-Transform](https://github.com/sidsam2026/Fast-Fourier-Transform) | FFT methods and a heat-equation solver, comparing RK4 and Euler stability |
-| [Bayesian-Inference](https://github.com/sidsam2026/Bayesian-Inference) | Bayesian estimation and MCMC: coin-toss priors and Monte Carlo estimates of π |
 | [Machine-Learning](https://github.com/sidsam2026/Machine-Learning) | Machine-learning notebooks |
 
 **In progress:** tree-level QED cross sections · RG running & gauge unification · dark-matter relic abundance · implied-volatility surfaces · VaR/CVaR risk engine
