@@ -1,16 +1,20 @@
-## Hi there 👋
+# Sidhartha Samtani
 
-<!--
-**sidsam2026/sidsam2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Theoretical particle physicist at the **University of Oklahoma** (Homer L. Dodge Department of Physics & Astronomy). I work on axion phenomenology and Peccei–Quinn cosmology, and build the numerical tools that go with it.
 
-Here are some ideas to get you started:
+**Research interests:** axions & saxions · PQ cosmology · dark radiation · quantum field theory · BSM phenomenology · scientific computing · quantitative finance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it does |
+|---|---|
+| [N-Body-Simulation](https://github.com/sidsam2026/N-Body-Simulation) | Orbital dynamics: Euler vs. leapfrog integrators, Voyager gravity assists past Jupiter and Saturn, with animations |
+| [Fast-Fourier-Transform](https://github.com/sidsam2026/Fast-Fourier-Transform) | FFT methods and a heat-equation solver, comparing RK4 and Euler stability |
+| [Bayesian-Inference](https://github.com/sidsam2026/Bayesian-Inference) | Bayesian estimation and MCMC: coin-toss priors and Monte Carlo estimates of π |
+| [Machine-Learning](https://github.com/sidsam2026/Machine-Learning) | Machine-learning notebooks |
+
+**In progress:** tree-level QED cross sections · RG running & gauge unification · dark-matter relic abundance · implied-volatility surfaces · VaR/CVaR risk engine
+
+## Tools
+
+Python (NumPy, SciPy, Matplotlib, SymPy) · Mathematica (FeynCalc, Package-X) · LaTeX · Jupyter
